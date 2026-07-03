@@ -1,0 +1,19 @@
+[
+    {
+        "no_invoice": "INV-20260703-466",
+        "tanggal": "2026-07-03 20:52:13",
+        "kasir": "admin",
+        "total": 83250,
+        "items": [
+            {
+                "id": 5,
+                "nama": "Semen Putih",
+                "harga": 75000,
+                "qty": 1,
+                "stok": 30
+            }
+        ],
+        "subtotal": 75000,
+        "ppn": 8250
+    }
+]

@@ -1,0 +1,52 @@
+{
+    "users": [
+        {
+            "id": "1",
+            "username": "admin",
+            "password": "admin123",
+            "nama_toko": "TB PANGESTU"
+        }
+    ],
+    "produk": [
+        {
+            "id": "1",
+            "nama": "Semen Gresik 50kg",
+            "kategori": "Semen",
+            "harga_jual": "85000.00",
+            "stok": "49"
+        },
+
+        {
+            "id": "3",
+            "nama": "Paku 2 inch",
+            "kategori": "Perkakas",
+            "harga_jual": "28500.00",
+            "stok": "100"
+        },
+        {
+            "id": "4",
+            "nama": "Pipa PVC",
+            "kategori": "Pipa",
+            "harga_jual": "42000.00",
+            "stok": "80"
+        }
+    ],
+    "transaksi": [
+        {
+            "id": "10",
+            "no_invoice": "INV-20260702-287",
+            "tanggal": "2026-07-02 20:22:53",
+            "total": "94350.00",
+            "kasir": "admin"
+        }
+    ],
+    "transaksi_detail": [
+        {
+            "id": "13",
+            "transaksi_id": "10",
+            "produk_id": "1",
+            "jumlah": "1",
+            "harga": "85000.00"
+        }
+    ]
+}
